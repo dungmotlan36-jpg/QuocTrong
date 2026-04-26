@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+<title>Hồ Quốc Trọng 12A</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: url("background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #1a1a1a;
+}
+
+.navbar .center {
+    font-size: 28px;
+    font-family: cursive;
+}
+
+.navbar img {
+    height: 35px;
+    margin-left: 10px;
+}
+
+
+.container {
+    display: flex;
+    height: 90vh;
+}
+
+.left {
+    width: 33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.avatar {
+    width: 370px;
+    height: auto;
+    border: 5px solid rgba(255,255,255,0.3);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    border-radius: 20px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.avatar-wrapper {
+    position: relative;
+    display: inline-block;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.avatar-wrapper::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -75%;
+    width: 50%;
+    height: 200%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.6),
+        transparent
+    );
+    transform: rotate(25deg);
+    opacity: 0;
+    animation: shine 60s infinite;
+}
+
+@keyframes shine {
+    0% {
+        left: -75%;
+        opacity: 0;
+    }
+    1% {
+        opacity: 1;
+    }
+    3% {
+        left: 125%;
+        opacity: 0;
+    }
+    100% {
+        left: 125%;
+        opacity: 0;
+    }
+}
+
+.right {
+    width: 67%;
+    padding: 60px 100px;
+}
+
+.right h1 {
+    font-size: 40px;
+    margin-bottom: 0px;
+    font-family: serif;
+}
+
+.right p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: black;
+}
+
+.intro-box {
+    max-width: 700px;
+    border-radius: 30px;
+    padding: 5px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border: 5px solid rgba(255,255,255,0.3);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.intro-box:hover {
+    transform: translateY(-5px);
+}
+
+.intro-box::before {
+    position: absolute;
+    inset: 0;
+    border-radius: 25px;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.5), transparent);
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+.slider {
+    display: flex;
+    width: 200%;
+    transition: transform 0.6s ease;
+}
+
+.slide {
+    width: 100%;
+    padding: 25px;
+}
+
+.dots {
+    text-align: center;
+    margin: 10px 0;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.dot {
+    display: inline-block;
+    margin: 5px;
+    border-radius: 50%;
+    cursor: pointer;
+    width: 10px;
+    height: 10px;
+    background: rgba(255,255,255,0.4);
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.dot.active {
+    background: white;
+}
+
+h1 {
+    text-align: center;
+    font-family: serif;
+    margin-bottom: 10px;
+    color: black;
+}
+
+.home-btn {
+    padding: 8px 20px;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.3);
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+</style>
+</head>
+
+<body>
+    
+<div class="navbar">
+    <a href="https://lop12a.github.io/LOP12A/?fbclid=IwY2xjawRWUSRleHRuA2FlbQIxMABicmlkETFiMEV6d09GV3hzeG11UXQ3c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHkWbCZFHulNwpwUSTF5lN1IhRcFZ6Vt2S7tnhnd3amgFqh8LcSL2H1IT7d6R_aem_Il3acuixf_mkj9VzmZoCDg" class="home-btn" target="_self">
+       ⬅ Quay lại trang chủ
+</a>
+    <div class="center">Hồ Quốc Trọng</div>
+    <div>
+    <a href="https://www.facebook.com/vegnn/" target="_blank">
+    <img src="facebook.png" class="logo">
+    <a href="https://www.instagram.com/15.vegnn_/" target="_blank">
+    <img src="instagram.png" class="logo">
+    <a href="https://github.com/CauBeVeng" target="_blank">
+    <img src="github.png" class="logo">
+    <a href="https://mail.google.com/mail/u/1/#inbox?compose=jrjtXMnpmNqWZBxxNstrjbHZtGnVcDnwKsLfTDXgWvrtrZWbMrnVHcMHLvhgPgVlHQxdncpl" target="_blank">
+    <img src="mail.png" class="logo">
+    </a>
+    </div>
+</div>
+
+<div class="container">
+    <div class="left">
+    <div class="avatar-wrapper">
+        <img src="self.png" class="avatar">
+    </div>
+</div>
+
+    <div class="right">
+    <div class="intro-box" id="box">
+        <div class="slider" id="slider">
+            <div class="slide">
+                <h1>Giới thiệu</h1>
+                <hr>
+                <p></p>
+                <p>Mình là Hồ Quốc Trọng,<br>Sinh ngày 15 tháng 12 năm 2008.<br>Mình là học sinh lớp 12A tại Trường THPT Hưng Yên.<br>Hiện tại mình đang sinh sống tại Hưng Yên và quê quán ở Phú Thọ.<br>Trong thời gian rảnh, mình thích chơi game, đá bóng, đi du lịch và xem phim.<br>Mình đặc biệt đam mê lập trình, nhất là phát triển máy chủ game và game độc lập.<br>Trong tương lai, mình mong muốn trở thành một developer chuyên nghiệp hoặc tham gia vào lĩnh vực chế tạo vi mạch bán dẫn.</p>
+               <hr>
+            </div>
+            <div class="slide">
+                <h1>Lời tri ân</h1>
+                <hr><br>
+                <p>Trước khi rời xa mái trường thân yêu,<br>em xin gửi lời cảm ơn chân thành đến các thầy cô<br>đã luôn tận tâm dạy dỗ, dìu dắt và truyền đạt cho chúng em<br>không chỉ kiến thức mà còn cả những bài học quý giá trong cuộc sống.<br>Cảm ơn tập thể lớp đã cùng nhau trải qua biết bao kỷ niệm vui buồn,<br>những giờ học, những lần cười đùa và cả những lúc cùng nhau cố gắng.<br>Tất cả sẽ luôn là những ký ức đẹp mà em sẽ trân trọng mãi mãi.<br>Chúc các thầy cô luôn mạnh khỏe, hạnh phúc và tiếp tục dẫn dắt nhiều thế hệ học sinh.<br>Chúc các bạn trong lớp luôn thành công trên con đường mình đã chọn.<br>Dù sau này mỗi người một hướng,<br>mong rằng chúng ta sẽ luôn nhớ về nhau như một phần thanh xuân không thể quên.</p>
+                <hr>
+            </div>
+        </div>
+        <div class="dots">
+            <span class="dot active" onclick="goSlide(0)"></span>
+            <span class="dot" onclick="goSlide(1)"></span>
+        </div>
+    </div>
+</div>
+
+<script>
+let current = 0;
+const slider = document.getElementById("slider");
+const dots = document.querySelectorAll(".dot");
+
+function goSlide(index){
+    current = index;
+    slider.style.transform = "translateX(-" + (index * 50) + "%)";
+
+    dots.forEach(dot => dot.classList.remove("active"));
+    dots[index].classList.add("active");
+}
+
+setInterval(() => {
+    current = (current + 1) % 2;
+    goSlide(current);
+}, 60000);
+
+document.getElementById("box").addEventListener("wheel", (e) => {
+    if(e.deltaY > 0){
+        goSlide(1);
+    } else {
+        goSlide(0);
+    }
+});
+</script>
+
+</body>
+</html>
